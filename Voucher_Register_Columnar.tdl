@@ -1,0 +1,17 @@
+[report: Voucher Register]
+      Title: "Voucher Register"
+      Form: Voucher Register Columnar
+      Columnar: Yes
+
+[form: Voucher Register Columnar]
+      Title: "Voucher Register Columnar"
+      Items:
+          Part: "Date"
+          Part: "Voucher Type"
+          Part: "Voucher Number"
+          Part: "Amount"
+          Part: "Inventory Items"
+
+[collection: Voucher Register]
+      Type: voucher
+      Filter: (date > 2026-03-01 AND date < 2026-03-31)
